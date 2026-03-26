@@ -67,7 +67,7 @@ export default function LandingPage() {
       buttonAnimation="slide-up"
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BTU7H38Zbe3PO097DVpO1WXqJi/a-clean-modern-financial-dashboard-inter-1774512459009-a5af5b6a.png"
       imageAlt="Dashboard aplikasi Keuangan TITL 2"
-      mediaAnimation="entrance-slide"
+      mediaAnimation="slide-up"
     />
   </div>
 
@@ -174,7 +174,7 @@ export default function LandingPage() {
       <TestimonialCardSixteen
       textboxLayout="default"
       useInvertedBackground={false}
-      animationType="entrance-slide"
+      animationType="slide-up"
       testimonials={[
         {
           id: "1",          name: "Rina Sari",          role: "Ketua Kelas",          company: "TITL 2",          rating: 5,
