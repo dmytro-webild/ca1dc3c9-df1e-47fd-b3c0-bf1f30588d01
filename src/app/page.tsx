@@ -75,7 +75,7 @@ export default function LandingPage() {
       <FeatureBento
       textboxLayout="default"
       useInvertedBackground={false}
-      animationType="entrance-slide"
+      animationType="slide-up"
       features={[
         {
           title: "Kelola Tabungan Siswa",          description: "Input dan lacak tabungan individu setiap siswa dengan mudah. Riwayat transaksi lengkap tersedia untuk transparansi.",          bentoComponent: "3d-task-list",          items: [
