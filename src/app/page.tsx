@@ -75,9 +75,10 @@ export default function LandingPage() {
       <FeatureBento
       textboxLayout="default"
       useInvertedBackground={false}
+      animationType="entrance-slide"
       features={[
         {
-          title: "Kelola Tabungan Siswa",          description: "Input dan lacak tabungan individu setiap siswa dengan mudah. Riwayat transaksi lengkap tersedia untuk transparansi.",          bentoComponent: "3d-task-list",          title: "Tabungan Siswa",          items: [
+          title: "Kelola Tabungan Siswa",          description: "Input dan lacak tabungan individu setiap siswa dengan mudah. Riwayat transaksi lengkap tersedia untuk transparansi.",          bentoComponent: "3d-task-list",          items: [
             {
               icon: DollarSign,
               label: "Input Tabungan",              time: "Mingguan"},
@@ -173,6 +174,7 @@ export default function LandingPage() {
       <TestimonialCardSixteen
       textboxLayout="default"
       useInvertedBackground={false}
+      animationType="entrance-slide"
       testimonials={[
         {
           id: "1",          name: "Rina Sari",          role: "Ketua Kelas",          company: "TITL 2",          rating: 5,
